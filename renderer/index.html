@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>番茄钟</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <!-- 标题栏 -->
+  <div id="titlebar">
+    <button id="btn-min" title="最小化">─</button>
+    <button id="btn-close" title="关闭">✕</button>
+  </div>
+
+  <!-- 计时器 -->
+  <div id="timer-container">
+    <svg id="progress-ring" viewBox="0 0 200 200">
+      <circle id="bg-circle" cx="100" cy="100" r="88" />
+      <circle id="progress-circle" cx="100" cy="100" r="88" />
+    </svg>
+    <div id="time-display">25:00</div>
+  </div>
+
+  <div id="mode-label">专注工作</div>
+
+  <!-- 按钮 -->
+  <div id="controls">
+    <button id="btn-start" class="ctrl-btn" title="开始">
+      <svg viewBox="0 0 24 24"><polygon points="6,3 20,12 6,21"/></svg>
+    </button>
+    <button id="btn-pause" class="ctrl-btn" title="暂停">
+      <svg viewBox="0 0 24 24"><rect x="5" y="3" width="5" height="18"/><rect x="14" y="3" width="5" height="18"/></svg>
+    </button>
+    <button id="btn-reset" class="ctrl-btn" title="重置">
+      <svg viewBox="0 0 24 24"><path d="M17.65 6.35A7.96 7.96 0 0012 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08A5.99 5.99 0 0112 18c-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z"/></svg>
+    </button>
+  </div>
+</div>
+
+<script src="timer.js"></script>
+</body>
+</html>
